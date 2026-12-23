@@ -31,13 +31,13 @@ Aplicación de gestión de reservas de apartamentos, clientes y servicios adicio
 
 Desarrollada con Java, Spring Boot, JPA, Hibernate y H2, mediante una arquitectura por capas, una API REST y una interfaz web.
 
-[Ver proyecto y demostración](https://cristiangarciarodriguez.com)
+[Portfolio](https://cristiangarciarodriguez.com) · [Código fuente](https://github.com/cristiangarciarodriguez/zl-suites) · [Demo interactiva](https://zl-suites.cristiangarciarodriguez.com)
 
 ### Movio — Cinema Management
 
 Aplicación de gestión cinematográfica desarrollada en Java, orientada a la administración de sesiones, clientes, reservas y disponibilidad de localidades.
 
-[Ver proyecto y demostración](https://cristiangarciarodriguez.com)
+[Portfolio](https://cristiangarciarodriguez.com) · [Código fuente](https://github.com/cristiangarciarodriguez/movio) · [Demo interactiva](https://movio.cristiangarciarodriguez.com)
 
 ### Profisio — Physiotherapy Management
 
