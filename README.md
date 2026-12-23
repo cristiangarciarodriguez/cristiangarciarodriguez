@@ -1,16 +1,60 @@
-## Hi there 👋
+# Cristian García Rodríguez
 
-<!--
-**cristiangarciarodriguez/cristiangarciarodriguez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Developer · Business & Data**
 
-Here are some ideas to get you started:
+*Conectando negocio, datos y tecnología.*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Sobre mí
+
+Profesional con más de 15 años de trayectoria en Inditex y más de 9 años como director de tienda, especializado en liderazgo de equipos, gestión operativa, análisis de indicadores y toma de decisiones basada en datos.
+
+Actualmente curso Desarrollo de Aplicaciones Web (DAW), orientando mi trayectoria profesional hacia el desarrollo de software y la aplicación de la tecnología a las necesidades del negocio.
+
+Me interesa especialmente la ingeniería de datos, el Big Data y la inteligencia artificial.
+
+## Tecnologías
+
+| Área | Tecnologías |
+| --- | --- |
+| Backend | Java · Spring Boot · REST API |
+| Frontend | HTML · CSS · JavaScript |
+| Persistencia | JPA · Hibernate · SQL · H2 |
+| Testing y documentación | JUnit 5 · Postman · Swagger |
+| Herramientas | Git · GitHub · Maven |
+| Infraestructura — en aprendizaje | Linux · Docker · Cloudflare · AWS |
+
+## Proyectos
+
+### ZL Suites — Apartment Management
+
+Aplicación de gestión de reservas de apartamentos, clientes y servicios adicionales.
+
+Desarrollada con Java, Spring Boot, JPA, Hibernate y H2, mediante una arquitectura por capas, una API REST y una interfaz web.
+
+[Ver proyecto y demostración](https://cristiangarciarodriguez.com)
+
+### Movio — Cinema Management
+
+Aplicación de gestión cinematográfica desarrollada en Java, orientada a la administración de sesiones, clientes, reservas y disponibilidad de localidades.
+
+[Ver proyecto y demostración](https://cristiangarciarodriguez.com)
+
+### Profisio — Physiotherapy Management
+
+Proyecto colaborativo de fin de ciclo DAW, actualmente en desarrollo, orientado a la gestión de clínicas de fisioterapia y al seguimiento de pacientes.
+
+[Ver prototipo](https://cristiangarciarodriguez.com)
+
+## Formación
+
+- Desarrollo de Aplicaciones Web (DAW) — Escuela Arte Granada · 2026–2027
+- Primer curso de Desarrollo de Aplicaciones Multiplataforma (DAM) — STEM Granada · 2025–2026
+
+## Contacto
+
+- [Portfolio profesional](https://cristiangarciarodriguez.com)
+- [LinkedIn](https://www.linkedin.com/in/cristian-garcia-rodriguez/)
+
+---
+
+Granada, España
